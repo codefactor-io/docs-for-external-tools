@@ -27,4 +27,4 @@ print(f"{1337:b}")
 
 ## Further Reading
 
-* [Ruff - sliced-integer-base-conversion (FURB116)](https://docs.astral.sh/ruff/rules/sliced-integer-base-conversion/)
+* [Ruff - f-string-number-format (FURB116)](https://docs.astral.sh/ruff/rules/f-string-number-format/)

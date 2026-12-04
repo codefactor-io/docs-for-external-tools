@@ -34,6 +34,6 @@ def func():
 
 ## Further Reading
 
-* [Ruff - consecutive-global-or-nonlocal-statements (FURB154)](https://docs.astral.sh/ruff/rules/consecutive-global-or-nonlocal-statements/)
+* [Ruff - repeated-global (FURB154)](https://docs.astral.sh/ruff/rules/repeated-global/)
 * [Python documentation: the `global` statement](https://docs.python.org/3/reference/simple_stmts.html#the-global-statement)
 * [Python documentation: the `nonlocal` statement](https://docs.python.org/3/reference/simple_stmts.html#the-nonlocal-statement)

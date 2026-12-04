@@ -25,5 +25,5 @@ A = math.pi * r**2
 
 ## Further Reading
 
-* [Ruff - hardcoded-math-constant (FURB152)](https://docs.astral.sh/ruff/rules/hardcoded-math-constant/)
+* [Ruff - math-constant (FURB152)](https://docs.astral.sh/ruff/rules/math-constant/)
 * [Python documentation: `math` constants](https://docs.python.org/3/library/math.html#constants)

@@ -30,4 +30,4 @@ z = x or y
 
 ## Further Reading
 
-* [Ruff - if-expr-with-body-as-condition (FURB110)](https://docs.astral.sh/ruff/rules/if-expr-with-body-as-condition/)
+* [Ruff - if-exp-instead-of-or-operator (FURB110)](https://docs.astral.sh/ruff/rules/if-exp-instead-of-or-operator/)

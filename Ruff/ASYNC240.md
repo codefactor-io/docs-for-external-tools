@@ -54,7 +54,7 @@ Purely computational path operations, such as `os.path.join()` and
 
 ## Further Reading
 
-* [Ruff - blocking-path-call-in-async-function (ASYNC240)](https://docs.astral.sh/ruff/rules/blocking-path-call-in-async-function/)
+* [Ruff - blocking-path-method-in-async-function (ASYNC240)](https://docs.astral.sh/ruff/rules/blocking-path-method-in-async-function/)
 * [Python documentation: `asyncio.to_thread`](https://docs.python.org/3/library/asyncio-task.html#asyncio.to_thread)
 * [Python documentation: `loop.run_in_executor`](https://docs.python.org/3/library/asyncio-eventloop.html#asyncio.loop.run_in_executor)
 * [aiofiles documentation: `aiofiles.os`](https://github.com/Tinche/aiofiles#usage)

@@ -34,4 +34,4 @@ async def double_sleep(x):
 
 ## Further Reading
 
-* [Ruff - trio-call-not-awaited (ASYNC105)](https://docs.astral.sh/ruff/rules/trio-call-not-awaited/)
+* [Ruff - trio-sync-call (ASYNC105)](https://docs.astral.sh/ruff/rules/trio-sync-call/)

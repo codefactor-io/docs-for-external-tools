@@ -30,6 +30,6 @@ contents = Path("file.txt").read_text()
 
 ## Further Reading
 
-* [Ruff - manual-path-read (FURB101)](https://docs.astral.sh/ruff/rules/manual-path-read/)
+* [Ruff - read-whole-file (FURB101)](https://docs.astral.sh/ruff/rules/read-whole-file/)
 * [Python documentation: `Path.read_bytes`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.read_bytes)
 * [Python documentation: `Path.read_text`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.read_text)

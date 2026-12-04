@@ -30,6 +30,6 @@ Path("file.txt").write_text("some text")
 
 ## Further Reading
 
-* [Ruff - manual-path-write (FURB103)](https://docs.astral.sh/ruff/rules/manual-path-write/)
+* [Ruff - write-whole-file (FURB103)](https://docs.astral.sh/ruff/rules/write-whole-file/)
 * [Python documentation: `Path.write_bytes`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.write_bytes)
 * [Python documentation: `Path.write_text`](https://docs.python.org/3/library/pathlib.html#pathlib.Path.write_text)
