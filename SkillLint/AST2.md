@@ -1,4 +1,4 @@
-Pattern: Dynamic eval() call
+Pattern: Dynamic `eval()` call
 
 Issue: -
 

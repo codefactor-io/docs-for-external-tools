@@ -1,4 +1,4 @@
-Pattern: Runtime compile() call
+Pattern: Runtime `compile()` call
 
 Issue: -
 

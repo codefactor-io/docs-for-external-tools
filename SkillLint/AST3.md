@@ -1,4 +1,4 @@
-Pattern: Dynamic __import__() call
+Pattern: Dynamic `__import__()` call
 
 Issue: -
 

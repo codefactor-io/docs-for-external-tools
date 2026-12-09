@@ -1,4 +1,4 @@
-Pattern: Dynamic exec() call
+Pattern: Dynamic `exec()` call
 
 Issue: -
 
