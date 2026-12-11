@@ -1,18 +1,12 @@
-Pattern: Goroutine leak on abandoned channel
+Pattern: Goroutine blocked on an unbuffered channel
 
 Issue: -
 
 ## Description
 
-A send on an unbuffered channel waits until someone receives it.
-If your function stops receiving, the goroutine that sends waits forever, and its memory and any locks it holds are never freed.
+A goroutine can block forever on an unbuffered send if the receiver exits early or reads fewer results than the senders produce.
 
-This rule flags goroutines that can get stuck this way, when:
-
-* you receive in a `select` that can take another case first, such as `<-ctx.Done()` or a timeout, or
-* you start goroutines in a loop but receive only one value.
-
-The easiest fix is to give the channel a buffer big enough for every send.
+A one-slot buffer is enough for the single send shown below. For an unknown number of sends, keep receiving or let senders stop on cancellation.
 
 ## Examples
 
@@ -49,3 +43,7 @@ func fetch(ctx context.Context) ([]byte, error) {
 	}
 }
 ```
+
+## Further Reading
+
+* [Go - Pipelines and cancellation](https://go.dev/blog/pipelines#stopping-short)
