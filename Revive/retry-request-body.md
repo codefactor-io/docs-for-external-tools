@@ -4,7 +4,7 @@ Issue: -
 
 ## Description
 
-Sending an `*http.Request` reads its body to the end. If you retry with the same request, there is no body left to send, so the retry fails or the server gets no data.
+The body of an HTTP request is the data you send, such as JSON or a file, and Go can read it only once. The first send uses it up. If you send the same request again, its body is already empty, so the server gets a request without your data, or the retry fails with an error.
 
 Before each retry, take a fresh body from `req.GetBody` or build a new request. `http.NewRequest` sets `GetBody` only for `*bytes.Buffer`, `*bytes.Reader` and `*strings.Reader` bodies. `req.Clone` does not help, because the copy shares the same body.
 
