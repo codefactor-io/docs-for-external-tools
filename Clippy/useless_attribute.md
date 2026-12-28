@@ -12,7 +12,7 @@ likely a `!` was forgotten.
 Checks for `extern crate` and `use` items annotated with
 lint attributes.
 
-This lint permits lint attributes for lints emitted on the items themself.
+This lint permits lint attributes for lints emitted on the items themselves.
 For `use` items these lints are:
 * `ambiguous_glob_reexports`
 * `dead_code`

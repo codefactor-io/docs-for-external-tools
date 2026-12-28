@@ -4,7 +4,9 @@ Issue: -
 
 ## Description
 
-`Stdin` is already buffered. Re-buffering it only increases the memcpy calls.
+Standard input already has its own buffer. Wrapping it in a `BufReader` adds a second one,
+so the same data is copied twice and the program does extra work for no benefit.
+Read from `stdin.lock()` directly instead.
 
 ## What it does
 

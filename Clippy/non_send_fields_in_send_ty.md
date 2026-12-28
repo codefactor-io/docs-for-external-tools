@@ -39,7 +39,7 @@ or specify correct bounds on generic type parameters (`T: Send`).
 
 This lint relies on heuristics to distinguish types that are actually
 unsafe to be sent across threads and `!Send` types that are expected to
-exist in  `Send` type. Its rule can filter out basic cases such as
+exist in a `Send` type. Its rule can filter out basic cases such as
 `Vec<*const T>`, but it's not perfect. Feel free to create an issue if
 you have a suggestion on how this heuristic can be improved.
 

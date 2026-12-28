@@ -17,7 +17,7 @@ This lint only warns outer attributes (`#[allow]`), as inner attributes
 (`#![allow]`) are usually used to enable or disable lints on a global scale.
 
 `#[allow]` written inside a macro is ignored because `#[expect]` has to be
-completed in every expansion
+completed in every expansion.
 
 ## Examples
 

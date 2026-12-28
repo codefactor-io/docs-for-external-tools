@@ -4,12 +4,12 @@ Issue: -
 
 ## Description
 
-Having superfluous parenthesis makes the code less readable
+Having superfluous parentheses makes the code less readable
 overhead when reading.
 
 ## What it does
 
-The lint checks for parenthesis on literals in range statements that are
+The lint checks for parentheses on literals in range statements that are
 superfluous.
 
 ## Examples

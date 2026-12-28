@@ -33,7 +33,7 @@ fn start_device(device: *mut MyDevice, addr: usize, count: usize) {
     }
 }
 ```
-Instead, operate on each primtive field individually:
+Instead, operate on each primitive field individually:
 ```rust
 struct MyDevice {
     addr: usize,

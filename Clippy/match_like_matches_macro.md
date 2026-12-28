@@ -8,7 +8,7 @@ Readability and needless complexity.
 
 ## What it does
 
-Checks for `match`  or `if let` expressions producing a
+Checks for `match` or `if let` expressions producing a
 `bool` that could be written using `matches!`
 
 ## Examples

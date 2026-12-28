@@ -4,7 +4,9 @@ Issue: -
 
 ## Description
 
-Calling `as_slice()` on a `Vec` before calling a method on it may be unnecessary because `Vec`s auto-dereference as slices.
+Slice methods such as `len()` can be called directly on a `Vec`, because Rust converts it to a slice
+automatically. The extra `as_slice()` call changes nothing and only makes the code longer to read.
+Remove it and call the method on the `Vec` itself.
 
 ## What it does
 

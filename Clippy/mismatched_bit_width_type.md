@@ -4,7 +4,7 @@ Issue: -
 
 ## Description
 
-Substracting `leading_zeros` from the number of bits of another type might be
+Subtracting `leading_zeros` from the number of bits of another type might be
 a buggy implementation of the `bit_width` method.
 
 ## What it does

@@ -4,8 +4,9 @@ Issue: -
 
 ## Description
 
-This is typically used to provide an explanation about the deprecation
-and preferred alternatives.
+Without a `note`, users only see that the item is deprecated. They are not told why,
+or what to use instead, and have to search for the answer themselves. Add a `note`
+that gives the reason and names the replacement.
 
 ## What it does
 

@@ -4,7 +4,7 @@ Issue: -
 
 ## Description
 
-Empty brackets after a enum variant declaration are redundant and can be omitted,
+Empty brackets after an enum variant declaration are redundant and can be omitted,
 and it may be desirable to do so consistently for style.
 
 However, removing the brackets also introduces a public constant named after the variant,

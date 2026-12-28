@@ -13,11 +13,14 @@ This lint warns about the use of literals as `write!`/`writeln!` args.
 
 ## Examples
 
+Example of **incorrect** code:
+
 ```rust
 writeln!(buf, "{}", "foo");
 ```
 
-Use instead:
+Example of **correct** code:
+
 ```rust
 writeln!(buf, "foo");
 ```

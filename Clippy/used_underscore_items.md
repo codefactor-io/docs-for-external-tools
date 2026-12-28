@@ -5,7 +5,7 @@ Issue: -
 ## Description
 
 A single leading underscore is usually used to indicate
-that a item will not be used. Using such a item breaks this
+that an item will not be used. Using such an item breaks this
 expectation.
 
 ## What it does

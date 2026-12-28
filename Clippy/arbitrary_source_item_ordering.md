@@ -82,7 +82,7 @@ following table shows the default groupings:
 | `macros`           | `macro`              |
 | `global_asm`       | `global_asm`         |
 | `UPPER_SNAKE_CASE` | `static`, `const`    |
-| `PascalCase`       | `ty_alias`, `opaque_ty`, `enum`, `struct`, `union`, `trait`, `trait_alias`, `impl` |
+| `PascalCase`       | `ty_alias`, `opaque_ty`, `enum`, `struct`, `union`, `trait`, `trait_alias`, `impl`, `test_binder_constraints` |
 | `lower_snake_case` | `fn`                 |
 
 The groups' names are arbitrary and can be changed to suit the
@@ -97,7 +97,7 @@ Example: *module inclusions and use statements to be at the top*
 module-item-order-groupings = [
     [ "modules", [ "extern_crate", "mod", "foreign_mod" ], ],
     [ "use", [ "use", ], ],
-    [ "everything_else", [ "macro", "global_asm", "static", "const", "ty_alias", "enum", "struct", "union", "trait", "trait_alias", "impl", "fn", ], ],
+    [ "everything_else", [ "macro", "global_asm", "static", "const", "ty_alias", "enum", "struct", "union", "trait", "trait_alias", "impl", "fn", "test_binder_constraints", ], ],
 ]
 ```
 

@@ -4,7 +4,7 @@ Issue: -
 
 ## Description
 
-Simplicity and readability. Instead we can easily use an builtin function.
+Simplicity and readability. Instead we can easily use a builtin function.
 
 ## What it does
 

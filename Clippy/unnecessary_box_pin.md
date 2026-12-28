@@ -20,7 +20,6 @@ suffices, in which case the `pin!` macro can be used.
 Example of **incorrect** code:
 
 ```rust
-
 fn now_or_never<F: Future>(fut: F) -> Option<F::Output> {
     let mut fut = Box::pin(fut);
 
@@ -34,7 +33,6 @@ fn now_or_never<F: Future>(fut: F) -> Option<F::Output> {
 Example of **correct** code:
 
 ```rust
-
 fn now_or_never<F: Future>(fut: F) -> Option<F::Output> {
     let mut fut = std::pin::pin!(fut);
 

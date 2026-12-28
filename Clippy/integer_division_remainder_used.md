@@ -4,7 +4,7 @@ Issue: -
 
 ## Description
 
-In cryptographic contexts, division can result in timing sidechannel vulnerabilities,
+In cryptographic contexts, division can result in timing side-channel vulnerabilities,
 and needs to be replaced with constant-time code instead (e.g. Barrett reduction).
 
 ## What it does

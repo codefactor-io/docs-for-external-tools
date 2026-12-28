@@ -33,7 +33,7 @@ This may appear fine at first given that it checks that the `u8` is within the v
 *however* the transmute is evaluated eagerly, meaning that it executes even if `op >= 4`!
 
 This makes the function unsound, because it is possible for the caller to cause undefined behavior
-(creating an enum with an invalid bitpattern) entirely in safe code only by passing an incorrect value,
+(creating an enum with an invalid bit pattern) entirely in safe code only by passing an incorrect value,
 which is normally only a bug that is possible in unsafe code.
 
 One possible way in which this can go wrong practically is that the compiler sees it as:

@@ -5,7 +5,7 @@ Issue: -
 ## Description
 
 Readability. There are `keys` and `values` methods that
-can be used to express that don't need the values or keys.
+can be used to express that you don't need the values or keys.
 
 ## What it does
 

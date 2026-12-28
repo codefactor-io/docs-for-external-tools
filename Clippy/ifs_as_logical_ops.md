@@ -19,7 +19,6 @@ Example of **incorrect** code:
 fn b(b1: bool) -> bool {
     if b1 { a() } else { false }
 }
-
 ```
 
 Example of **correct** code:
