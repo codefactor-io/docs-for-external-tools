@@ -9,9 +9,8 @@ likely to be intended as a different number.
 
 ## What it does
 
-Checks for calls to [`splitn`]
-(https://doc.rust-lang.org/std/primitive.str.html#method.splitn) and
-related functions with either zero or one splits.
+Checks for calls to [`splitn`](https://doc.rust-lang.org/std/primitive.str.html#method.splitn)
+and related functions with either zero or one splits.
 
 ## Examples
 

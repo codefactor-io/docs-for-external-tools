@@ -22,17 +22,13 @@ they are equivalent to `1`. (Related discussion in [rust-clippy#7306](https://gi
 Example of **incorrect** code:
 
 ```rust
-fn main() {
-    let x = String::from("hello world").repeat(1);
-}
+let x = String::from("hello world").repeat(1);
 ```
 
 Example of **correct** code:
 
 ```rust
-fn main() {
-    let x = String::from("hello world").clone();
-}
+let x = String::from("hello world").clone();
 ```
 
 ## Further Reading

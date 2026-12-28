@@ -17,17 +17,13 @@ Looks for blocks of expressions and fires if the last expression returns
 Example of **incorrect** code:
 
 ```rust
-fn main() {
-    println!("Hello world")
-}
+println!("Hello world")
 ```
 
 Example of **correct** code:
 
 ```rust
-fn main() {
-    println!("Hello world");
-}
+println!("Hello world");
 ```
 
 ## Further Reading

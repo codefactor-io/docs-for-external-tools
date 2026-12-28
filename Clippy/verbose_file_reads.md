@@ -9,7 +9,7 @@ See also: [fs::read docs](https://doc.rust-lang.org/std/fs/fn.read.html), [fs::r
 
 ## What it does
 
-Checks for usage of File::read_to_end and File::read_to_string.
+Checks for usage of ``File::read_to_end`` and `File::read_to_string`.
 
 ## Examples
 

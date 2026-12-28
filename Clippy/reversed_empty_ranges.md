@@ -17,23 +17,19 @@ are constant and `x` is greater to `y`. Also triggers if `x` is equal to `y` whe
 Example of **incorrect** code:
 
 ```rust
-fn main() {
-    (10..=0).for_each(|x| println!("{}", x));
+(10..=0).for_each(|x| println!("{}", x));
 
-    let arr = [1, 2, 3, 4, 5];
-    let sub = &arr[3..1];
-}
+let arr = [1, 2, 3, 4, 5];
+let sub = &arr[3..1];
 ```
 
 Example of **correct** code:
 
 ```rust
-fn main() {
-    (0..=10).rev().for_each(|x| println!("{}", x));
+(0..=10).rev().for_each(|x| println!("{}", x));
 
-    let arr = [1, 2, 3, 4, 5];
-    let sub = &arr[1..3];
-}
+let arr = [1, 2, 3, 4, 5];
+let sub = &arr[1..3];
 ```
 
 ## Further Reading

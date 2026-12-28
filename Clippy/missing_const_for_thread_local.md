@@ -11,7 +11,7 @@ local implementation that can avoid lazy initialization. For types that do not
 need to be dropped, this can enable an even more efficient implementation that
 does not need to track any additional state.
 
-https://doc.rust-lang.org/std/macro.thread_local.html
+<https://doc.rust-lang.org/std/macro.thread_local.html>
 
 ## What it does
 

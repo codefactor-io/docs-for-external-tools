@@ -4,11 +4,13 @@ Issue: -
 
 ## Description
 
-Using `append` instead of `extend` is more concise and faster
+Using `append()` instead of `extend()` is more concise, and faster because the
+`append()` method can take advantage of knowledge of the collection’s structure.
 
 ## What it does
 
-Checks for occurrences where one vector gets extended instead of append
+Checks for use of `extend()` and `drain()` methods to transfer items from one `Vec`,
+`VecDeque`, or `BinaryHeap` to another.
 
 ## Examples
 

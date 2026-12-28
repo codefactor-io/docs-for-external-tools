@@ -4,13 +4,15 @@ Issue: -
 
 ## Description
 
-This specific common use case can be rewritten as `s.parse::<primitive>()`
+This specific common use case can be rewritten as `s.parse::<integer>()`
 (and in most cases, the turbofish can be removed), which reduces code length
 and complexity.
 
 ## What it does
 
-Checks for function invocations of the form `primitive::from_str_radix(s, 10)`
+Checks for function invocations of the form `integer::from_str_radix(s, 10)`
+
+This also applies to `NonZero` integer types on Rust 1.98 and later.
 
 ## Examples
 

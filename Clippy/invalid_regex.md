@@ -23,7 +23,7 @@ Regex::new("(")
 Example of **correct** code:
 
 ```rust
-Regex::new("\(")
+Regex::new(r"\(")
 ```
 
 ## Further Reading

@@ -16,6 +16,9 @@ the `#[expect]` attribute (See [RFC 2383](https://rust-lang.github.io/rfcs/2383-
 This lint only warns outer attributes (`#[allow]`), as inner attributes
 (`#![allow]`) are usually used to enable or disable lints on a global scale.
 
+`#[allow]` written inside a macro is ignored because `#[expect]` has to be
+completed in every expansion
+
 ## Examples
 
 Example of **incorrect** code:

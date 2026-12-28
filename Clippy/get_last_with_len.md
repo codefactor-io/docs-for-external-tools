@@ -11,7 +11,7 @@ Note that using `x[x.len() - 1]` is semantically different from
 `x.last()`.  Indexing into the array will panic on out-of-bounds
 accesses, while `x.get()` and `x.last()` will return `None`.
 
-There is another lint (get_unwrap) that covers the case of using
+There is another lint (`get_unwrap`) that covers the case of using
 `x.get(index).unwrap()` instead of `x[index]`.
 
 ## What it does

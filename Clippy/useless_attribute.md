@@ -14,22 +14,22 @@ lint attributes.
 
 This lint permits lint attributes for lints emitted on the items themself.
 For `use` items these lints are:
-* ambiguous_glob_reexports
-* dead_code
-* deprecated
-* hidden_glob_reexports
-* unreachable_pub
-* unused
-* unused_braces
-* unused_import_braces
-* clippy::disallowed_types
-* clippy::enum_glob_use
-* clippy::macro_use_imports
-* clippy::module_name_repetitions
-* clippy::redundant_pub_crate
-* clippy::single_component_path_imports
-* clippy::unsafe_removed_from_name
-* clippy::wildcard_imports
+* `ambiguous_glob_reexports`
+* `dead_code`
+* `deprecated`
+* `hidden_glob_reexports`
+* `unreachable_pub`
+* `unused`
+* `unused_braces`
+* `unused_import_braces`
+* `clippy::disallowed_types`
+* `clippy::enum_glob_use`
+* `clippy::macro_use_imports`
+* `clippy::module_name_repetitions`
+* `clippy::redundant_pub_crate`
+* `clippy::single_component_path_imports`
+* `clippy::unsafe_removed_from_name`
+* `clippy::wildcard_imports`
 
 For `extern crate` items these lints are:
 * `unused_imports` on items with `#[macro_use]`

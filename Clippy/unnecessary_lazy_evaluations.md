@@ -18,6 +18,7 @@ simpler code:
  - `or_else` to `or`
  - `get_or_insert_with` to `get_or_insert`
  - `ok_or_else` to `ok_or`
+ - `map_or_else` to `map_or`
  - `then` to `then_some` (for msrv >= 1.62.0)
 
 ## Examples

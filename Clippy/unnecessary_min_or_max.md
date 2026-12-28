@@ -11,7 +11,7 @@ to compare values, it may even cause confusion.
 
 Checks for unnecessary calls to `min()` or `max()` in the following cases
 - Either both side is constant
-- One side is clearly larger than the other, like i32::MIN and an i32 variable
+- One side is clearly larger than the other, like `i32::MIN` and an `i32` variable
 
 ## Examples
 

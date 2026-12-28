@@ -9,7 +9,7 @@ It's more idiomatic to use the [functional update syntax](https://doc.rust-lang.
 ## What it does
 
 Checks for immediate reassignment of fields initialized
-with Default::default().
+with `Default::default()`.
 
 ## Examples
 

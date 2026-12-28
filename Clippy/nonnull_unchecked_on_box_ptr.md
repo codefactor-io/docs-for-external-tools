@@ -4,11 +4,12 @@ Issue: -
 
 ## Description
 
-`NonNull::new_unchecked` is an unsafe function, which we don't need to call at all if we can instead use a mutable reference.
+`NonNull::new_unchecked` is an unsafe function with a safe alternative when coming
+from a `Box`.
 
 ## What it does
 
-Checks for unsafe usage of `NonNull::new_unchecked(Box::into_raw(x))`, and suggests calling `NonNull::from_mut(Box::leak(x))` instead.
+Checks for uses of `NonNull::new_unchecked(Box::into_raw(x))`.
 
 ## Examples
 
@@ -25,7 +26,7 @@ Example of **correct** code:
 ```rust
 use std::ptr::NonNull;
 let one = Box::new(1);
-let ptr = NonNull::from_mut(Box::leak(one));
+let ptr = Box::into_non_null(one);
 ```
 
 ## Further Reading

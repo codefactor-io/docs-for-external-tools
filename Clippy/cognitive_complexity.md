@@ -23,8 +23,8 @@ For more detailed information, see [rust-clippy#3793](https://github.com/rust-la
 
 ## Lints to consider instead of this
 
-* [`excessive_nesting`](https://rust-lang.github.io/rust-clippy/master/index.html#excessive_nesting)
-* [`too_many_lines`](https://rust-lang.github.io/rust-clippy/master/index.html#too_many_lines)
+* [`excessive_nesting`](https://rust-lang.github.io/rust-clippy/main/index.html#excessive_nesting)
+* [`too_many_lines`](https://rust-lang.github.io/rust-clippy/main/index.html#too_many_lines)
 
 ## Further Reading
 

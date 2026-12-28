@@ -4,8 +4,7 @@ Issue: -
 
 ## Description
 
-Using literals as `writeln!` args is inefficient
-(c.f., https://github.com/matthiaskrgr/rust-str-bench) and unnecessary
+Using literals as `writeln!` args is [inefficient] and unnecessary
 (i.e., just put the literal in the format string)
 
 ## What it does
@@ -14,17 +13,16 @@ This lint warns about the use of literals as `write!`/`writeln!` args.
 
 ## Examples
 
-Example of **incorrect** code:
-
 ```rust
 writeln!(buf, "{}", "foo");
 ```
 
-Example of **correct** code:
-
+Use instead:
 ```rust
 writeln!(buf, "foo");
 ```
+
+[inefficient]: https://github.com/matthiaskrgr/rust-str-bench
 
 ## Further Reading
 

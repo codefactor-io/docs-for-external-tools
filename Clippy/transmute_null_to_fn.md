@@ -6,7 +6,7 @@ Issue: -
 
 Creating a null function pointer is undefined behavior.
 
-More info: https://doc.rust-lang.org/nomicon/ffi.html#the-nullable-pointer-optimization
+More info: <https://doc.rust-lang.org/nomicon/ffi.html#the-nullable-pointer-optimization>
 
 ## What it does
 

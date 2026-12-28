@@ -4,8 +4,7 @@ Issue: -
 
 ## Description
 
-Using literals as `println!` args is inefficient
-(c.f., https://github.com/matthiaskrgr/rust-str-bench) and unnecessary
+Using literals as `println!` args is [inefficient] and unnecessary
 (i.e., just put the literal in the format string)
 
 ## What it does
@@ -21,6 +20,8 @@ use the literal without formatting:
 ```rust
 println!("foo");
 ```
+
+[inefficient]: https://github.com/matthiaskrgr/rust-str-bench
 
 ## Further Reading
 

@@ -21,8 +21,10 @@ immediately terminate the program.
 Example of **correct** code:
 
 ```rust
+use std::process;
+
 fn main() {
-    std::process::exit(0);
+    process::exit(0);
 }
 ```
 

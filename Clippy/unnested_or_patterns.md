@@ -19,17 +19,13 @@ Another way to think of this is that it rewrites patterns in
 Example of **incorrect** code:
 
 ```rust
-fn main() {
-    if let Some(0) | Some(2) = Some(0) {}
-}
+if let Some(0) | Some(2) = Some(0) {}
 ```
 
 Example of **correct** code:
 
 ```rust
-fn main() {
-    if let Some(0 | 2) = Some(0) {}
-}
+if let Some(0 | 2) = Some(0) {}
 ```
 
 ## Further Reading

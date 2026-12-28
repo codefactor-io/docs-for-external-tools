@@ -4,7 +4,7 @@ Issue: -
 
 ## Description
 
-Using the #[non_exhaustive] attribute expresses better the intent
+Using the `#[non_exhaustive]` attribute expresses better the intent
 and allows possible optimizations when applied to enums.
 
 ## What it does

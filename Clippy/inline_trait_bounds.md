@@ -29,7 +29,7 @@ fn foo<T>() where T: Clone {}
 
 ## Known limitations
 
-Only lints functions and method declararions. Bounds on structs, enums,
+Only lints functions and method declarations. Bounds on structs, enums,
 and impl blocks are not yet covered.
 
 ## Further Reading

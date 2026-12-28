@@ -10,7 +10,7 @@ the iterator is a `DoubleEndedIterator`. Since Rust traits do not allow speciali
 
 ## What it does
 
-Checks for `Iterator::last` being called on a  `DoubleEndedIterator`, which can be replaced
+Checks for `Iterator::last` being called on a `DoubleEndedIterator`, which can be replaced
 with `DoubleEndedIterator::next_back`.
 
 ## Examples
@@ -26,6 +26,12 @@ Example of **correct** code:
 ```rust
 let last_arg = "echo hello world".split(' ').next_back();
 ```
+
+## Known issues
+
+The suggestion may change code behavior when an iterator adapter has side effects. For example,
+a `move` closure passed to `filter` may mutate captured state. Replacing `last()` with `next_back()`
+changes the order in which the closure is evaluated, which could change the final result.
 
 ## Further Reading
 

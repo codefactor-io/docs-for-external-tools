@@ -23,7 +23,7 @@ let t = b;
 b = a;
 a = t;
 ```
-Use std::mem::swap():
+Use `std::mem::swap()`:
 ```rust
 let mut a = 1;
 let mut b = 2;

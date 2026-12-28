@@ -9,7 +9,7 @@ These lints should only be enabled on a lint-by-lint basis and with careful cons
 
 ## What it does
 
-Checks for `warn`/`deny`/`forbid` attributes targeting the whole clippy::restriction category.
+Checks for `warn`/`deny`/`forbid` attributes targeting the whole `clippy::restriction` category.
 
 ## Examples
 

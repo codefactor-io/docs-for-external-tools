@@ -9,7 +9,7 @@ Readability, this can be written more concisely as
 
 ## What it does
 
-Checks for usage of `_.as_ref().map(Deref::deref)` or its aliases (such as String::as_str).
+Checks for usage of `_.as_ref().map(Deref::deref)` or its aliases (such as `String::as_str`).
 
 ## Examples
 

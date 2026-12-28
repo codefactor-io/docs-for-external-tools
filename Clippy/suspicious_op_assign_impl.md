@@ -8,8 +8,8 @@ This is probably a typo or copy-and-paste error and not intended.
 
 ## What it does
 
-Lints for suspicious operations in impls of OpAssign, e.g.
-subtracting elements in an AddAssign impl.
+Lints for suspicious operations in impls of `OpAssign`, e.g.
+subtracting elements in an `AddAssign` impl.
 
 ## Examples
 

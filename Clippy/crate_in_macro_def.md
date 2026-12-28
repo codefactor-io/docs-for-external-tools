@@ -6,7 +6,7 @@ Issue: -
 
 `crate` refers to the macro call's crate, whereas `$crate` refers to the macro definition's
 crate. Rarely is the former intended. See:
-https://doc.rust-lang.org/reference/macros-by-example.html#hygiene
+<https://doc.rust-lang.org/reference/macros-by-example.html#hygiene>
 
 ## What it does
 
